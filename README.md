@@ -12,6 +12,7 @@ Adopted by the Technical Steering Committee under the Charter.
 
 * [Maintainers](policies/maintainers.md): becoming, and remaining, a maintainer of a project area
 * [AI Usage Policy](policies/ai-usage.md): using AI tools when contributing
+* [Low-risk changes](policies/low-risk-changes.md) (proposed): which small documentation and test changes need lighter review
 
 #### Linux Foundation policies
 
