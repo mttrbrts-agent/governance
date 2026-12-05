@@ -12,6 +12,7 @@ Adopted by the Technical Steering Committee under the Charter.
 
 * [Maintainers](policies/maintainers.md): becoming, and remaining, a maintainer of a project area
 * [AI Usage Policy](policies/ai-usage.md): using AI tools when contributing
+* [TSC Elections](policies/tsc-elections.md) (proposed): who may vote and stand, nominations, and attendance
 
 #### Linux Foundation policies
 
@@ -37,7 +38,7 @@ New members may join the Accord Project as an individual or as a corporate spons
 Follow the process on the Accord Project website:
 https://accordproject.org/contribute 
 
-If you contribute in ways other than code, such as legal expertise, template design, events or community support, add yourself to the [Friends of Accord Project](friendsOfAccordProject.md). Once your pull request is merged, you are also eligible to vote in TSC elections.
+If you contribute in ways other than code, such as legal expertise, template design, events or community support, add yourself to the [Friends of Accord Project](friendsOfAccordProject.md). Once your pull request is merged, you are also eligible to vote in TSC elections announced after that.
 
 ### Proposals
 

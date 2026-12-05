@@ -5,7 +5,7 @@ Not every contribution to Accord Project is code. Friends of Accord Project are 
 ## Why add your name
 
 - **Recognition.** This list credits contributions that don't show up in commit history.
-- **A vote in TSC elections.** Any individual who has made at least one commit to an Accord Project repository may vote in elections for the Technical Steering Committee ([Charter](accord-project-technical-charter.md), section 5(b)). When your pull request adding your name is merged, it counts as that commit.
+- **A vote in TSC elections.** Any individual who has made at least one commit to an Accord Project repository may vote in elections for the Technical Steering Committee ([Charter](accord-project-technical-charter.md), section 5(b)). When your pull request adding your name is merged, it counts as that commit. It must be merged before an election is announced to count for that election ([TSC Elections policy](policies/tsc-elections.md), section 2).
 
 ## How to join
 
